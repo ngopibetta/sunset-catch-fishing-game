@@ -9,8 +9,10 @@ at the dock shop, and see what the day was worth before the sun goes down.
 
 - Open `game/index.html` in a desktop browser — it plays fully offline, no network requests,
   no external assets. All art is drawn with Canvas and all sound is synthesized with WebAudio.
-- Or serve it locally with Node 22+: `node main.ts` then visit http://127.0.0.1:8137/
+- Or serve it locally with Node 22+: `node main.ts --serve` then visit http://127.0.0.1:8137/
 - `node main.ts --check` verifies the deliverable files.
+- `node main.ts` is the bounty hand-in: it copies `game/` and `screenshots/` to
+  `/output` (or `$MAKEFUN_OUTPUT_DIR`) and writes `dossier.json` there.
 
 ## Controls
 
@@ -38,7 +40,9 @@ at the dock shop, and see what the day was worth before the sun goes down.
 ## Layout
 
 - `game/index.html` — the whole game (HTML/CSS/JS, no dependencies)
-- `main.ts` — Node 22 local server + deliverable check
+- `main.ts` — Node 22 hand-in (copies `game/` + `screenshots/`, writes `dossier.json`),
+  plus `--serve` local server and `--check` deliverable check
+- `vendor/makefun-game.ts` — the make.fun kit library, copied unchanged
 - `screenshots/` — real renders of the game (cast, bite, reel fight, catch + shop)
 - `LICENSE` — MIT
 
