@@ -1,3 +1,4 @@
+// Sunset Catch entrypoint: grader hand-in by default, --serve and --check for local use.
 // Sunset Catch — entry hand-in for the make.fun "Make the best fishing game" bounty.
 // Node 22+, standard library only, no network.
 //
