@@ -1,5 +1,9 @@
 # Sunset Catch
 
+[![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/ngopibetta/sunset-catch-fishing-game/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/ngopibetta/sunset-catch-fishing-game/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+
 A complete, original fishing game built for the make.fun "Make the best fishing game" bounty.
 One dock, one rod, one golden hour: cast with timing and power, watch the bobber for the bite,
 then fight the fish in a hold-and-release tension minigame. Sell your haul, upgrade your gear
